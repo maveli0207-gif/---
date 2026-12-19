@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>준호랑 산책 쿠폰</title>
+<meta name="claude:search" content="A single gift coupon shaped like a ticket with a tear-off stub, on a starry night background. It is a Christmas coupon for a walk together, with five red tear-off stubs that you drag to rip off one at a time, valid every day. Also called a gift voucher, ticket or coupon card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%;margin:0}
+body{background:radial-gradient(1.5px 1.5px at 12% 18%,#fff 50%,#0000),radial-gradient(1px 1px at 28% 72%,#fff 50%,#0000),radial-gradient(1.5px 1.5px at 44% 30%,#ffe8b0 50%,#0000),radial-gradient(1px 1px at 63% 12%,#fff 50%,#0000),radial-gradient(2px 2px at 78% 64%,#fff 50%,#0000),radial-gradient(1px 1px at 90% 26%,#fff 50%,#0000),radial-gradient(1px 1px at 7% 88%,#fff 50%,#0000),radial-gradient(1.5px 1.5px at 55% 90%,#fff 50%,#0000),radial-gradient(1px 1px at 35% 50%,#cfe0ff 50%,#0000),radial-gradient(1px 1px at 85% 85%,#fff 50%,#0000),radial-gradient(120% 90% at 50% 0%,#17405a 0%,#0b2436 45%,#04101a 100%) fixed;color:#f8f0dc;font:16px/1.55 "Gowun Dodum",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:40px 16px max(40px,env(safe-area-inset-bottom))}
+header{text-align:center}
+h1{font:700 clamp(28px,6vw,40px)/1.1 "Gowun Batang",serif;margin:0}
+header p{margin:8px 0 0;color:#b9c9d6}
+.wrap{position:relative;width:min(640px,100%)}
+.tk{width:min(640px,100%);margin:0 auto;color:#3a2216;font:16px/1.75 "Gowun Batang",serif;text-align:left;word-break:keep-all}
+.tk-body{filter:drop-shadow(0 22px 40px rgba(0,0,0,.45))}
+.tk-main{position:relative;background:#fbf3e1;border-radius:12px 12px 0 0;padding:28px clamp(22px,5vw,38px) 24px;-webkit-mask:radial-gradient(circle at 0 100%,#0000 14px,#000 15px) left/51% 100% no-repeat,radial-gradient(circle at 100% 100%,#0000 14px,#000 15px) right/51% 100% no-repeat;mask:radial-gradient(circle at 0 100%,#0000 14px,#000 15px) left/51% 100% no-repeat,radial-gradient(circle at 100% 100%,#0000 14px,#000 15px) right/51% 100% no-repeat}
+.tk-main::before{content:"";position:absolute;inset:10px;border:1.5px solid #d4aa4f;border-radius:6px;pointer-events:none}
+.tk-top{display:flex;align-items:center;gap:8px;color:#9a7a4a;font-size:14px}
+.tk h2{font:700 clamp(26px,5.5vw,34px)/1.15 "Gowun Batang",serif;color:#b3132c;margin:8px 0 4px}
+.tk .big{font:700 clamp(19px,4vw,22px)/1.4 "Gowun Batang",serif;margin:0 0 12px;color:#3a2216}
+.tk-main p{margin:0 0 8px}
+.tk-meta{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:12px;padding-top:10px;border-top:1px solid #ead9b4;font-size:15px;color:#7a5a38}
+.tk-meta b{color:#b3132c}
+.tk-stubs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.slot{position:relative;min-height:118px}
+.ghost{position:absolute;inset:8px 5px;border:2px dashed rgba(251,243,225,.4);border-radius:8px;display:grid;place-items:center;color:rgba(251,243,225,.6);font:14px "Gowun Dodum",sans-serif}
+.stub{position:absolute;inset:0;width:100%;min-height:0;margin:0;padding:8px 2px;border:0;border-radius:0;background:#b3132c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M15 6l2.4 6.6 7 .2-5.5 4.3 2 6.8-5.9-4-5.9 4 2-6.8-5.5-4.3 7-.2z' fill='%23f2cf73' opacity='.35'/%3E%3Cpath d='M45 36l1.5 4 4.3.2-3.4 2.6 1.2 4.1-3.6-2.4-3.6 2.4 1.2-4.1-3.4-2.6 4.3-.2z' fill='%23fff3d6' opacity='.3'/%3E%3C/svg%3E");color:#fff4dc;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font:400 14px/1.3 "Gowun Batang",serif;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;backdrop-filter:none;transition:transform .45s cubic-bezier(.3,1.5,.5,1),opacity .35s}
+.slot+.slot .stub{border-left:2px dashed rgba(251,243,225,.9)}
+.slot:first-child .stub{border-radius:0 0 0 12px;-webkit-mask:radial-gradient(circle at 0 0,#0000 14px,#000 15px);mask:radial-gradient(circle at 0 0,#0000 14px,#000 15px)}
+.slot:last-child .stub{border-radius:0 0 12px 0;-webkit-mask:radial-gradient(circle at 100% 0,#0000 14px,#000 15px);mask:radial-gradient(circle at 100% 0,#0000 14px,#000 15px)}
+.stub strong{font:700 clamp(17px,4vw,21px)/1.2 "Gowun Batang",serif;color:#ffe3a0}
+.stub small{font-size:13px;opacity:.85}
+.stub:hover{border-color:rgba(251,243,225,.9)}
+.stub:focus-visible{outline:3px solid #f2cf73;outline-offset:-3px}
+.stub.drag{transition:none;cursor:grabbing;z-index:5}
+.stub.gone{opacity:0;pointer-events:none;transition:transform .5s ease-in,opacity .45s ease-in}
+.tk-foot{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:18px;text-align:center}
+.tk-msg{margin:0;min-height:1.5em;color:#ffe3a0;font:700 18px/1.5 "Gowun Batang",serif}
+.tk-hint{margin:0;color:#b9c9d6;font:15px/1.5 "Gowun Dodum",sans-serif}
+.tk-undo{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(242,207,115,.55);background:transparent;color:#f8f0dc;font:16px "Gowun Dodum",sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.stub,.stub.gone{transition:opacity .2s}}
+</style>
+</head>
+<body>
+<header>
+  <h1>엄마에게 온 쿠폰</h1>
+  <p>산책 가고 싶은 날, 쿠폰을 한 장씩 뜯어 쓰세요</p>
+</header>
+<div class="wrap">
+<div class="tk" data-coupon>
+  <div class="tk-body">
+    <div class="tk-main">
+      <div class="tk-top"><svg width="22" height="22" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-46 11-15 44-14 18 6 27 38 0 19-27 38-18 6-44-14-11-15Z" fill="#e0b041"/></svg><span>2026 크리스마스 선물</span></div>
+      <h2 id="ct">준호랑 산책 쿠폰</h2>
+      <p class="big">엄마, 저랑 같이 산책 가요</p>
+      <p>엄마는 맨날 집안일에 제 걱정까지 하느라 쉴 틈이 없잖아요. 이 쿠폰 쓰는 날은 아무것도 신경 쓰지 말고, 저랑 천천히 걸으면서 이야기해요.</p>
+      <p>밤에 가면 엄마가 좋아하는 별도 같이 봐요.</p>
+      <div class="tk-meta"><span>사용기간 <b>매일매일</b></span><span>총 5회</span><span>남은 산책 <b class="tk-left">5</b>회</span></div>
+    </div>
+    <div class="tk-stubs">
+      <div class="slot"><span class="ghost">사용함</span><button class="stub" type="button" aria-label="산책 쿠폰 1번째 장 뜯기"><svg width="16" height="16" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-46 11-15 44-14 18 6 27 38 0 19-27 38-18 6-44-14-11-15Z" fill="#f2cf73"/></svg><strong>산책</strong><span>1회</span><small>No.1</small></button></div>
+      <div class="slot"><span class="ghost">사용함</span><button class="stub" type="button" aria-label="산책 쿠폰 2번째 장 뜯기"><svg width="16" height="16" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-46 11-15 44-14 18 6 27 38 0 19-27 38-18 6-44-14-11-15Z" fill="#f2cf73"/></svg><strong>산책</strong><span>1회</span><small>No.2</small></button></div>
+      <div class="slot"><span class="ghost">사용함</span><button class="stub" type="button" aria-label="산책 쿠폰 3번째 장 뜯기"><svg width="16" height="16" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-46 11-15 44-14 18 6 27 38 0 19-27 38-18 6-44-14-11-15Z" fill="#f2cf73"/></svg><strong>산책</strong><span>1회</span><small>No.3</small></button></div>
+      <div class="slot"><span class="ghost">사용함</span><button class="stub" type="button" aria-label="산책 쿠폰 4번째 장 뜯기"><svg width="16" height="16" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-46 11-15 44-14 18 6 27 38 0 19-27 38-18 6-44-14-11-15Z" fill="#f2cf73"/></svg><strong>산책</strong><span>1회</span><small>No.4</small></button></div>
+      <div class="slot"><span class="ghost">사용함</span><button class="stub" type="button" aria-label="산책 쿠폰 5번째 장 뜯기"><svg width="16" height="16" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-46 11-15 44-14 18 6 27 38 0 19-27 38-18 6-44-14-11-15Z" fill="#f2cf73"/></svg><strong>산책</strong><span>1회</span><small>No.5</small></button></div>
+    </div>
+  </div>
+  <div class="tk-foot">
+    <p class="tk-msg" role="status"></p>
+    <p class="tk-hint">아래 빨간 쿠폰을 한 장 잡고 쭉 끌어서 뜯어주세요</p>
+    <button class="tk-undo" type="button" hidden>방금 뜯은 거 되돌리기</button>
+  </div>
+</div>
+</div>
+<script>
+{
+const KEY = 'walk-coupon-torn-v2';
+let used = [];
+try { used = JSON.parse(localStorage.getItem(KEY) || '[]').filter(n => Number.isInteger(n) && n >= 0 && n < 5); } catch (e) { used = []; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(used)); } catch (e) {} };
+document.querySelectorAll('[data-coupon]').forEach(root => {
+  const stubs = [...root.querySelectorAll('.stub')], left = root.querySelector('.tk-left'), msg = root.querySelector('.tk-msg'), hint = root.querySelector('.tk-hint'), undo = root.querySelector('.tk-undo');
+  function render() {
+    stubs.forEach((s, i) => { const g = used.includes(i); s.classList.toggle('gone', g); if (!s.classList.contains('drag')) s.style.transform = ''; s.tabIndex = g ? -1 : 0; s.setAttribute('aria-hidden', g); });
+    const n = 5 - used.length; left.textContent = n; undo.hidden = !used.length; hint.hidden = n === 0;
+  }
+  function tear(s, i, dx, dy) {
+    const len = Math.hypot(dx, dy) || 1;
+    s.classList.remove('drag');
+    s.style.transform = `translate(${dx / len * 260 + dx}px, ${dy / len * 260 + dy + 120}px) rotate(${(dx >= 0 ? 1 : -1) * 35}deg)`;
+    s.classList.add('gone'); used.push(i); save();
+    const n = 5 - used.length;
+    msg.textContent = n ? `산책 1회 사용! 엄마, 언제 나갈까요? 말만 해요. (남은 산책 ${n}회)` : '5번 다 썼어요! 준호한테 새 쿠폰 달라고 해요.';
+    setTimeout(render, 500); left.textContent = n; undo.hidden = false;
+  }
+  stubs.forEach((s, i) => {
+    let d = null;
+    s.addEventListener('pointerdown', e => { if (used.includes(i)) return; d = { x: e.clientX, y: e.clientY, dx: 0, dy: 0 }; s.setPointerCapture(e.pointerId); s.classList.add('drag'); });
+    s.addEventListener('pointermove', e => {
+      if (!d) return;
+      d.dx = e.clientX - d.x; d.dy = e.clientY - d.y;
+      const dist = Math.hypot(d.dx, d.dy), k = dist < 45 ? .3 : (.3 * 45 + (dist - 45)) / dist; // the paper resists, then rips
+      s.style.transform = `translate(${d.dx * k}px, ${d.dy * k}px) rotate(${d.dx * k * .12}deg)`;
+    });
+    const end = () => { if (!d) return; const { dx, dy } = d; d = null; if (Math.hypot(dx, dy) > 95) tear(s, i, dx, dy); else { s.classList.remove('drag'); s.style.transform = ''; } };
+    s.addEventListener('pointerup', end);
+    s.addEventListener('pointercancel', () => { d = null; s.classList.remove('drag'); s.style.transform = ''; });
+    s.addEventListener('click', e => { if (e.detail === 0 && !used.includes(i)) tear(s, i, 0, 1); }); // Enter / Space
+  });
+  undo.addEventListener('click', () => { used.pop(); save(); msg.textContent = ''; render(); });
+  render();
+});
+}
+</script>
+</body>
+</html>
